@@ -182,9 +182,15 @@ And now it runs again!
 
 Resources:
 https://brew.sh/
+
 https://www.swissns.ch/site/2014/05/running-mac-os-xs-built-in-dhcp-server/
+
 https://krypted.com/mac-os-x/replace-macos-server-dhcp-service-built-macos-dhcp-service/
+
 https://www.xarg.org/2017/07/set-up-internet-sharing-on-mac-osx-using-command-line-tools/
+
 https://murusfirewall.com/Documentation/OS%20X%20PF%20Manual.pdf
+
 https://github.com/openconnect
+
 https://gist.github.com/alirezaomidi/9eeea3aa0a0a5a3404ea82f12741a475
